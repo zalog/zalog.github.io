@@ -12,11 +12,7 @@ export default defineConfig({
     defaultLocale: 'ro',
     routing: { prefixDefaultLocale: false },
   },
-  integrations: [
-    sitemap({
-      i18n: { defaultLocale: 'ro', locales: { ro: 'ro-RO', en: 'en-US' } },
-    }),
-  ],
+  integrations: [sitemap()],
   vite: {
     plugins: [tailwindcss()],
   },
